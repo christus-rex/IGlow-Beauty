@@ -1,0 +1,3 @@
+# Mandatory visual prompt compilation
+
+Effective 2026-12-06. `00DepictionStyle00.txt` at repository root is mandatory for every compiled visual prompt and every prompt pack. Embed its complete verbatim text in each individual compiled prompt, and include the unmodified source file in every pack including ZIP archives. Repeat full hero and style locks per independent batch. Validate inclusion before delivery; fail closed on missing style. Preserve project-specific explicit exceptions, originals, HOLDs and LyricsLock approvals. Hidden MARB in video textures/reflections is permitted only as specified by the master; readable branding is not permitted in clean pixels. Do not start renders or publish solely because this policy is installed.
