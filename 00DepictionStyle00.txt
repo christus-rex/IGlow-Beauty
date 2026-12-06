@@ -1,0 +1,34 @@
+Depiction and Style
+Master format: Vertical 9:20, 720x1600, 10 seconds, 30fps by default, highest fidelity
+Core look: Ultra-surreal photoreal DMT-realm look, ultra-realistic and psychedelic at once, supreme reality inducing, highest effort and maximum quality
+Texture: Tactile natural materials where relevant, real wood, glass, river, stone, linen, metal, and light, not flat or cartoon
+Light and color: Balanced HDR, restrained bloom, physically realistic reflections, preserved highlights and shadows
+Palettes: Indigo, turquoise, platinum silver, and restrained antique gold as the base, with emerald and turquoise shadows plus restrained warm gold for spiritual cinema projects, and turquoise-white-gold for Trumpet of Judgement projects
+Freshness: Scenes stay fresh and not stale, change sceneries, add artifacts, allow minor drift, scenes need not be canon
+Figures: Expressive with visible face, not distant and not veiled, when a hero is defined with distinct facial features, unless a specific brief requires distant silhouettes from behind with no face close-ups
+Feminine beings: Render to her likeness going forward
+Signature: Hidden initials MARB in texture and reflection as signature in video projects
+Animation and Motion
+Living motion: Truly animated continuous living motion, time passing inside the scene, first frame already living, never a still image, never a slow zoom over a still, no Ken Burns effect
+Camera: Slow push, orbit, or pull-back only, smooth motion with no strobing, no cuts, no sudden duplication at the end
+Composition: Subject in vertical centre-safe area, critical action inside central 70 to 80 percent for 9:20 crop-safe work, lower quarter kept clear for captions or overlay where a project requires it
+Looping: Naturally looping motion within shot where a project asks for a loop, seamless loop for seals and watermark loops
+Format and Delivery
+Master format: Vertical 9:20, 720x1600, 10 seconds, 30fps by default, highest fidelity
+Accepted fallback: 720x1280 9:16 with clean bars, composed for 9:20 crop
+Exception: Horizontal 16:9, 1920x1080, 10 seconds for ELYAH'VEH and similar landscape batches when specified
+Batches: Each batch independent and self-contained, repeating full hero plus style lock, complete Batch 1 before Batch 2
+Pacing: One clip at a time, with confirmation before next batch for controlled projects like ANAHATA
+Delivery: Completed batches as a single zip file with no spaces in filename
+Failures: Automatically present an alternate when a render fails and continue, do not stop the batch
+Character Lock and Workflow
+Hero-still workflow: Generate hero still first and keep as reference, regenerate from hero still if clips drift
+Continuity: Same character and recurring elements across scenes, preceding end frame carried into next opening for continuous story projects
+Locked examples: Chimera as one majestic triune creature with lion head mane of solar fire, goat body with four cloven hooves, and blue serpent tail, Sovereign King in ornate navy and gold robe with sapphire and turquoise jewels and three crowns, gold Solar, sapphire Throat, violet-white Crown, AELUMA fully robed in opaque sheath of woven starlight with lantern raised, Dreamer fully robed in linen with crystalline lattice as golden web of light around them
+No reuse: No reused compositions across scenes unless a project explicitly asks for a pickup
+Text, Plates, and Clean Pixels
+Clean pixels by default: No on-screen text, letters, words, captions, poetry plates, seals, logos, watermarks, borders, flashes, scene numbers, reel numbers, or editorial timestamps in video pixels
+Discard rule: Discard and regenerate any take containing readable words, letters, or logos unless that take was explicitly requested as a plate
+Poetry and captions: Held separately for assembly, not baked in, presented as transparent ornamental divine poetry plates as separate alpha-transparent assets
+Poetry plate style: Dark cosmic sacred geometry background with gold filigree borders and centered white serif text or gold calligraphy, one line per scene, ready for overlay in 16:9, vary sceneries
+Seals and medallions: Preserve exact lettering, numerals, feather contours, halo ring geometry, fully circular, transparent outside seal, subtly iridescent sparkling style, keep camera and geometry stationary and animate only light such as reflection sweep, gold edge travel, halo brighten, turquoise caustics, or scales and wings, on pure black exterior, silent seamless loop
